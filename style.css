@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+li {
+    margin: 5px;
+    padding: 8px;
+    color: white;
+    list-style: none;
+}
+
+.income { background: green; }
+.expense { background: red; }
+
+button {
+    margin: 3px;
+}

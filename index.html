@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Budget Tracker</h2>
+
+<input type="text" id="desc" placeholder="Description">
+<input type="number" id="amount" placeholder="Amount">
+<select id="type">
+    <option value="Income">Income</option>
+    <option value="Expense">Expense</option>
+</select>
+<button onclick="add()">Add</button>
+
+<br><br>
+
+<button onclick="show('All')">All</button>
+<button onclick="show('Income')">Income</button>
+<button onclick="show('Expense')">Expense</button>
+
+<h3>Total Income: ₹<span id="inc">0</span></h3>
+<h3>Total Expense: ₹<span id="exp">0</span></h3>
+<h3>Balance: ₹<span id="bal">0</span></h3>
+
+<ul id="list"></ul>
+
+<canvas id="chart" width="250" height="250"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
